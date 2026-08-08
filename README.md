@@ -61,16 +61,6 @@ npm run dev                   # → http://localhost:3000
 
 ---
 
-## Demo Credentials (after seed)
-
-| Role | Email | Password |
-|---|---|---|
-| Admin | admin@smarthire.com | Admin@1234 |
-| HR Manager | hr@smarthire.com | Hr@1234 |
-| Recruiter | recruiter@smarthire.com | Rec@1234 |
-
----
-
 ## Project Structure
 
 ```
