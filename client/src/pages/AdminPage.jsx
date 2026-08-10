@@ -102,7 +102,7 @@ export default function AdminPage() {
         </div>
       )}
 
-      {/* Users tables */}
+      {/* Users table */}
       <div className="card overflow-hidden">
         <div className="px-5 py-4 border-b border-gray-100 flex items-center justify-between">
           <h2 className="font-semibold text-gray-800">Users ({users.length})</h2>
