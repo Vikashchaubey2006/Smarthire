@@ -113,7 +113,7 @@ export default function AnalyticsPage() {
           </ResponsiveContainer>
         </div>
 
-        {/* Score distribution */}
+        {/* Score distributions */}
         <div className="card p-5">
           <h3 className="font-semibold text-gray-800 mb-4">Score Distribution</h3>
           <ResponsiveContainer width="100%" height={240}>
